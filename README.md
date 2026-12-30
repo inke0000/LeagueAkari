@@ -1,3 +1,27 @@
+# League Akari 大乱斗备选英雄评级
+
+[下载 Windows x64 版](https://github.com/inke0000/LeagueAkari/releases/latest/download/Akari-Tier-1.5.1-win-x64.zip) · [查看发布说明](https://github.com/inke0000/LeagueAkari/releases/latest) · [构建与测试](community/aram-tiers/README.md)
+
+这是 inke0000 基于 [LeagueAkari/LeagueAkari v1.5.1](https://github.com/LeagueAkari/LeagueAkari/tree/v1.5.1) 维护的非官方分支。选人时，直接看备选席英雄头像上的彩色 T 级标签，就能比较可换英雄的强度。标签不拦截鼠标点击，仍可直接点击头像换人。
+
+## 这个分支改了什么
+
+- **按模式显示评级**。极地大乱斗使用 OP.GG 全球全段位数据，海克斯大乱斗使用该模式的独立评级。两套数据分别缓存 30 分钟。
+- **跟随备选席刷新**。队友换走英雄后，标签跟着新的头像顺序更新。备选席为空、离开选人阶段或切出客户端时，浮层会隐藏。
+- **区分缺失数据和请求失败**。单个英雄缺少评级时显示问号。请求失败时暂时隐藏标签，5 秒后可重试。
+
+## 怎么用
+
+1. 退出正在运行的 Akari，下载并完整解压上方的 ZIP 包。
+2. 运行 LeagueAkari.exe。遇到显卡加速相关的启动问题，可试用 Start-Akari.cmd。
+3. 进入大乱斗选人界面，备选席有英雄时即可查看评级。
+
+此版本未签名。已通过换人、模式切换和浮层隐藏的模拟测试，不同分辨率、缩放和多屏环境下的定位仍需实测。更新到上游官方版会覆盖本分支的改动。
+
+---
+
+## 原项目说明
+
 <div align="center">
   <div>
     <img

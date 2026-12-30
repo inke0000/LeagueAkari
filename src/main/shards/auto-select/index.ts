@@ -1,5 +1,6 @@
 import { IAkariShardInitDispose, Shard } from '@shared/akari-shard'
 
+import { akariBenchLabels151 } from './bench-tiers'
 import { AkariApiMain } from '../akari-api'
 import { AkariIpcMain } from '../ipc'
 import { LeagueClientMain } from '../league-client'
@@ -125,6 +126,9 @@ export class AutoSelectMain implements IAkariShardInitDispose {
     this._localMessage.watch()
     this._banPick.watch()
     this._benchController.watch()
+    if (process.platform === 'win32') {
+      akariBenchLabels151(this._leagueClient)
+    }
     this._tradeController.watch()
   }
 }
